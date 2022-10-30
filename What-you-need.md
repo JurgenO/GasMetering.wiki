@@ -21,5 +21,6 @@ For debouncing, I added
 * Power Supply 5V
 * Device Housing (currently in development)
 
-**To program the the Arduino** 
+**To program the Arduino** 
+
 *FTDI Adapter [details](https://asksinpp.de/Grundlagen/01_hardware.html#aufbau)
