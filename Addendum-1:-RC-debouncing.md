@@ -7,7 +7,15 @@ The Reed Relay may be connected to the Arduino Pro Mini without any RC debouncin
 When the Reed Relay closes, this may lead to bouncing as depicted below.
 
 ![Bouncing 1](https://github.com/JurgenO/GasMetering/blob/main/Bouncing_noRC_3.png)
+
 Bouncing example #1
 
 ![Bouncing 2](https://github.com/JurgenO/GasMetering/blob/main/Bouncing_noRC_2.png)
+
 Bouncing example #2
+
+Bouncing is handled in software or in hardware. For this project I decided to debounce via an RC filter. The values are not critical, I had a 150 Ohm resistor and a 680 nF capacitor available.
+
+The circuit with RC debouncing:
+
+![Reed Relay connected with RC debouncing](https://github.com/JurgenO/GasMetering/blob/main/p147_GasMetering_RC_Schaltplan.jpg)
