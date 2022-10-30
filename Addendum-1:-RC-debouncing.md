@@ -4,7 +4,7 @@ The Reed Relay may be connected to the Arduino Pro Mini without any RC debouncin
 
 ![Reed Relay connected without RC debouncing](https://github.com/JurgenO/GasMetering/blob/main/p147_GasMetering_noRC_Schaltplan.jpg)
 
-When the Reed Relay closes, this may lead to bouncing as depicted below.
+When the Reed Relay closes, this may lead to bouncing. See the oscilloskope trace below, measured at Atmega's input D8:
 
 ![Bouncing 1](https://github.com/JurgenO/GasMetering/blob/main/Bouncing_noRC_3.png)
 
