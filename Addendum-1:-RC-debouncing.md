@@ -19,3 +19,8 @@ Bouncing is handled in software or in hardware. For this project I decided to de
 The circuit with RC debouncing:
 
 ![Reed Relay connected with RC debouncing](https://github.com/JurgenO/GasMetering/blob/main/p147_GasMetering_RC_Schaltplan.jpg)
+
+
+And the voltage measured at Atmega's D8 is much smoother:
+
+
