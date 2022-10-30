@@ -24,3 +24,5 @@ The circuit with RC debouncing:
 And the voltage measured at Atmega's D8 is much smoother:
 
 
+
+![No bouncing](https://github.com/JurgenO/GasMetering/blob/main/NoBouncing_RC_1.png)
