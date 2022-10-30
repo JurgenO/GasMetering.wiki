@@ -11,11 +11,8 @@ For debouncing, I added
 
 **What you need for the AskSin++ / Homematic**
 
-What you need is explained en detail [here](https://asksinpp.de/Grundlagen/01_hardware.html#aufbau)
-
-It is 
-* Arduino Pro Mini 3.3V ATMega328P
-* CC1101 Radio Module
+* Arduino Pro Mini 3.3V ATMega328P [details](https://asksinpp.de/Grundlagen/01_hardware.html#aufbau)
+* CC1101 Radio Module [details](https://asksinpp.de/Grundlagen/01_hardware.html#aufbau)
 
 **To program the the Arduino** 
-*FTDI Adapter
+*FTDI Adapter [details](https://asksinpp.de/Grundlagen/01_hardware.html#aufbau)
