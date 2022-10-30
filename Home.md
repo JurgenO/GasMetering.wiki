@@ -7,4 +7,5 @@ Gas consumption is counted via a Reed Relay. The data is collected and made avai
 This is my first GitHub project - so I'm happy to learn alot by feedback.
 
 
+**Concept**
 
