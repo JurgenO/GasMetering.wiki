@@ -19,8 +19,8 @@ For debouncing, I added
 > However, this is out of stock currently (November 2022). 
 > Another circuit boad my be sourced via [AskSin++ boards](https://asksinpp.de/Platinen/#pcb-autoren). 
 > Or use a [stripboard](https://en.wikipedia.org/wiki/Stripboard).
-* 0,96 Zoll OLED SSD1306 Display I2C 128 x 64 Pixel 
-* Power Supply 5V [AZ Delivery](https://www.az-delivery.de/products/0-96zolldisplay)
+* 0,96 Zoll OLED SSD1306 Display I2C 128 x 64 Pixel [AZ Delivery](https://www.az-delivery.de/products/0-96zolldisplay)
+* Power Supply 5V 
 * Device Housing (currently in development)
 
 **To program the Arduino** 
