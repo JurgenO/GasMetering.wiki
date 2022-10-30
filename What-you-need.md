@@ -1,13 +1,13 @@
 **What you need for the sensor**
 
-* Reed Relay, NC, 2 mm diameter, 
+* Reed Relay, NO, 2 mm glas diameter, 7 mm glas length
 > e.g. [Reichelt KSK 1A87 Reed-Kontakt, 1 Schließer, I=0,1A, Ø=2,0mm](https://www.reichelt.de/reed-kontakt-1-schliesser-i-0-1a-2-0mm-ksk-1a87-p6281.html?search=KSK+1a87)
 * Sensor housing (currently in development)
 * Cable
 
 For debouncing, I added
-* Resistor 100 Ohm
-* Capacity 670 uF
+* Resistor 150 Ohm
+* Capacity 670 nF
 
 
 **What you need for the AskSin++ / Homematic**
