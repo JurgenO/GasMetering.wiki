@@ -17,7 +17,7 @@ For debouncing, I added
 > I used "Platine AskSinPP-Universal-X" via [Smarthome-Tipps](https://www.smarthome-tricks.de/produkt/platine-asksinpp-universal-x/)
 > However, this is out of stock currently (November 2022). 
 > Another circuit boad my be sourced via [AskSin++ boards](https://asksinpp.de/Platinen/#pcb-autoren). 
-> Or use a [stripboard](https://en.wikipedia.org/wiki/Stripboard)
+> Or use a [stripboard](https://en.wikipedia.org/wiki/Stripboard).
 * Power Supply 5V
 * Device Housing (currently in development)
 
