@@ -9,5 +9,5 @@ This is my first GitHub project - so I'm happy to learn alot by feedback.
 
 ![Gas Metering Concept](https://github.com/JurgenO/GasMetering/blob/main/p147_GasZaehler_intro.gif)
 
-Gas consumption is counted via a sensor using a [Reed Relay](https://en.wikipedia.org/wiki/Reed_relay). The data is collected and made available via [AskSin++](https://asksinpp.de/) to an HomeMatic environment.
+Gas consumption is counted via a sensor using a [Reed Switch](https://en.wikipedia.org/wiki/Reed_relay). The data is collected and made available via [AskSin++](https://asksinpp.de/) to an HomeMatic environment.
 
