@@ -1,10 +1,10 @@
-The Reed Relay may be connected to the Arduino Pro Mini without any RC debouncing:
+The Reed Switch may be connected to the Arduino Pro Mini without any RC debouncing:
 
 
 
-![Reed Relay connected without RC debouncing](https://github.com/JurgenO/GasMetering/blob/main/p147_GasMetering_noRC_Schaltplan.jpg)
+![Reed Switch connected without RC debouncing](https://github.com/JurgenO/GasMetering/blob/main/p147_GasMetering_noRC_Schaltplan.jpg)
 
-When the Reed Relay closes, this may lead to bouncing. See the oscilloskope trace below, measured at Atmega's input D8:
+When the Reed Switch closes, this may lead to bouncing. See the oscilloskope trace below, measured at Atmega's input D8:
 
 ![Bouncing 1](https://github.com/JurgenO/GasMetering/blob/main/Bouncing_noRC_3.png)
 
@@ -14,7 +14,9 @@ Bouncing example #1
 
 Bouncing example #2
 
-Bouncing is handled in software or in hardware. For this project I decided to debounce via an RC filter. The values are not critical, I had a 150 Ohm resistor and a 680 nF capacitor available.
+Bouncing may lead t wrong counting, hence de-bouncing is necessary.
+
+Bouncing can be handled in software or in hardware. For this project I decided to debounce via an RC filter. The values are not critical, I had a 150 Ohm resistor and a 680 nF capacitor available.
 
 The circuit with RC debouncing:
 
