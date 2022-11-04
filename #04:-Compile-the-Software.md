@@ -3,6 +3,7 @@ I use Microsoft Visual Studio Code with platformIO Add-on.
 To get the code onto the Arduino Mini Pro
 
 **Change to your Device Serial **
+
 Modify the the file main.cpp
 
 Change _"papa555555",           // Device Serial"_
