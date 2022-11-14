@@ -14,7 +14,7 @@ Bouncing example #1
 
 Bouncing example #2
 
-Bouncing may lead t wrong counting, hence de-bouncing is necessary.
+Bouncing may lead to wrong counting, hence de-bouncing is necessary.
 
 Bouncing can be handled in software or in hardware. For this project I decided to debounce via an RC filter. The values are not critical, I had a 150 Ohm resistor and a 680 nF capacitor available.
 
