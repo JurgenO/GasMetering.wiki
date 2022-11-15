@@ -23,7 +23,7 @@ The circuit with RC debouncing:
 ![Reed Relay connected with RC debouncing](https://github.com/JurgenO/GasMetering/blob/main/p147_GasMetering_RC_Schaltplan.jpg)
 
 
-And the voltage measured at Atmega's D8 is much smoother:
+And the voltage measured at Arduino's A0 input is much smoother:
 
 
 
