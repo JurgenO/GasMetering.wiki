@@ -25,4 +25,4 @@ For debouncing, I added
 
 **To program the Arduino** 
 
-*FTDI Adapter [details](https://asksinpp.de/Grundlagen/01_hardware.html#aufbau)
+* FTDI Adapter [details](https://asksinpp.de/Grundlagen/01_hardware.html#aufbau)
