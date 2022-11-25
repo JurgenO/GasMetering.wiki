@@ -2,9 +2,6 @@
 
 This wiki is to document the development of a gas metering device.
 
-This is my first GitHub project - so I'm happy to learn alot by feedback.
-
-
 **Concept**
 
 ![Gas Metering Concept](https://github.com/JurgenO/GasMetering/blob/main/p147_GasZaehler_intro.gif)
