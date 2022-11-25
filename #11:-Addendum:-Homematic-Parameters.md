@@ -18,3 +18,6 @@ GAS_POWER floating value 0.00 - 16777.215 [m3]
 
 # Youtube Videos
 [Gaszähler mit Reed-Kontakt - Zählerstand mit dem ioBroker tracken | haus-automatisierung.com](https://youtu.be/v-AmTuO-aso)
+
+[Homematic User Treffen 2018: Staffelung Sendeverhalten](https://youtu.be/uAyzimU60jw)
+
