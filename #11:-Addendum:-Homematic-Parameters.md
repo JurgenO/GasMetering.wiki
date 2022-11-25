@@ -1,0 +1,11 @@
+# Intro
+
+What is ?
+What is ?
+
+# EQ3 definition
+[HomeMatic-Script](https://www.eq-3.de/downloads/download/homematic/hm_web_ui_doku/hm_devices_Endkunden.pdf)
+defines
+
+GAS_ENERGY_COUNTER floating value 0.000 - 2147483.647 [m3]
+GAS_POWER floating value 0.00 - 16777.215 [m3]
