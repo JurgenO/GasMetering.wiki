@@ -1,7 +1,7 @@
 # Intro
+What is the meaning of the Homematic parameters GAS_ENERGY_COUNTER and GAS_POWER?
 
-What is ?
-What is ?
+Short answer: it is not fully clear to me yet :-( .
 
 # EQ3 definition
 [HomeMatic-Script](https://www.eq-3.de/downloads/download/homematic/hm_web_ui_doku/hm_devices_Endkunden.pdf)
