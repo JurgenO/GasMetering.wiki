@@ -2,8 +2,10 @@
 
 ![Schematic-Breadboard](https://github.com/JurgenO/GasMetering/blob/main/p147_GasMetering_Steckplatine.jpg)
 
+# Schematic 
 ![Schematic-circuit](https://github.com/JurgenO/GasMetering/blob/main/p147_GasMetering_Schaltplan.jpg)
 
+# Description
 * Actually a 5V power supply is used
 * Note that the 5V power supply ges into RAW
 * An Arduino Pro Mini is used
