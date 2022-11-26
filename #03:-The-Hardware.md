@@ -1,7 +1,8 @@
 # Schematic on breadboard
 
-![Schematic](https://github.com/JurgenO/GasMetering/blob/main/p147_GasMetering_Steckplatine.jpg)
+![Schematic-Breadboard](https://github.com/JurgenO/GasMetering/blob/main/p147_GasMetering_Steckplatine.jpg)
 
+![Schematic-circuit](https://github.com/JurgenO/GasMetering/blob/main/p147_GasMetering_Schaltplan.jpg)
 
 * Actually a 5V power supply is used
 * Note that the 5V power supply ges into RAW
