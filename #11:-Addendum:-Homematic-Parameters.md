@@ -1,19 +1,13 @@
-# Intro
-What is the meaning of the Homematic parameters GAS_ENERGY_COUNTER and GAS_POWER?
-
-# Summary
-It seems that GAS_ENERGY_COUNTER is the accumulated gas volume over time. It starts at zero when the device resets.
-
-It seems that GAS_POWER is the current consumption per time interval. 
+# GAS ENERGY COUNTER
+The GAS ENERGY COUNTER is the accumulated gas volume over time. 
+It is measured in m3.
+It starts at zero when the device resets.
 
 
-# EQ3 definition
-[HomeMatic-Script](https://www.eq-3.de/downloads/download/homematic/hm_web_ui_doku/hm_devices_Endkunden.pdf)
-defines
+# GAS POWER
+GAS_POWER seems to be the current consumption per time interval. 
+However, [HomeMatic-Script](https://www.eq-3.de/downloads/download/homematic/hm_web_ui_doku/hm_devices_Endkunden.pdf) defines the unit as m3. I would expect that the unit is  m3 / time interval.
 
-GAS_ENERGY_COUNTER floating value 0.000 - 2147483.647 [m3]
-
-GAS_POWER floating value 0.00 - 16777.215 [m3]
 
 # Homematic Forum threads
 [Thread 1](https://homematic-forum.de/forum/viewtopic.php?f=76&t=45764)
