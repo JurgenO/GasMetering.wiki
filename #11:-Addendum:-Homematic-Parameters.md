@@ -8,6 +8,7 @@ It starts at zero when the device resets.
 GAS_POWER seems to be the current consumption per time interval. 
 However, [HomeMatic-Script](https://www.eq-3.de/downloads/download/homematic/hm_web_ui_doku/hm_devices_Endkunden.pdf) defines the unit as m3. I would expect that the unit is  m3 / time interval.
 
+**Note:** the software has been changed so that GAS POWER is converted to m3 / h.
 
 # Homematic Forum threads
 [Thread 1](https://homematic-forum.de/forum/viewtopic.php?f=76&t=45764)
