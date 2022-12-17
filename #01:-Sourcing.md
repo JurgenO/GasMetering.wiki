@@ -13,7 +13,9 @@
 * Capacity 100 nF
 * Resistor 330 Ohm 
 * LED 3mm
-* PSK 4 pins [Reichelt](https://www.reichelt.de/kupplungs-leergehaeuse-crimptechnik-4-polig-psk-254-4w-p694.html?&trstct=pol_2&nbc=1)
+* 1 x PSK 4 pin [Reichelt](https://www.reichelt.de/kupplungs-leergehaeuse-crimptechnik-4-polig-psk-254-4w-p694.html?&trstct=pol_2&nbc=1)
+* 2 x PSK 2 pin [Reichelt](https://www.reichelt.de/kupplungs-leergehaeuse-crimptechnik-2-polig-psk-254-2w-p14857.html?&trstct=pol_11&nbc=1)
+* 
 * 0,96 Zoll OLED SSD1306 Display I2C 128 x 64 Pixel [AZ Delivery](https://www.az-delivery.de/products/0-96zolldisplay)
 * 4 M2x3mm self-tappig screws to fix the display
 * Power Supply 5V 
