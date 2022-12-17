@@ -4,9 +4,6 @@
 * Sensor housing ( [Printables](https://www.printables.com/model/308913-gas-metering-device-sensor-housing-for-reed-switch) or [Thingiverse](https://www.thingiverse.com/thing:5603875) )
 * Cable
 
-For debouncing, I added
-
-
 **What you need for the AskSin++ / Homematic**
 
 * Arduino Pro Mini 3.3V ATMega328P [details](https://asksinpp.de/Grundlagen/01_hardware.html#aufbau)
