@@ -17,3 +17,5 @@ Find technical details about Arduino Pro Mini and AskSinPP [here](https://asksin
 # PCB
 
 ![PCB](https://github.com/JurgenO/GasMetering/blob/main/PCB_Dec_2022_A.gif)
+
+Note: I did not add the config switch S1
