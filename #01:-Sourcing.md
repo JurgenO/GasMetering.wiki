@@ -13,16 +13,15 @@
 * Capacity 100 nF
 * Resistor 330 Ohm 
 * LED 3mm
+* 0,96 Zoll OLED SSD1306 Display I2C 128 x 64 Pixel [AZ Delivery](https://www.az-delivery.de/products/0-96zolldisplay)
+* 4 M2x3mm self-tappig screws to fix the display
+* Power Supply 5V 
+* Device Housing ([Printables](https://www.printables.com/model/342198-gas-metering-device-housing-for-pcb))
 * Circuit board  
 > I used "Platine AskSinPP-Universal-X" via [Smarthome-Tipps](https://www.smarthome-tricks.de/produkt/platine-asksinpp-universal-x/)
 > However, this is out of stock currently (November 2022). 
 > Another circuit boad my be sourced via [AskSin++ boards](https://asksinpp.de/Platinen/#pcb-autoren). 
 > Or use a [stripboard](https://en.wikipedia.org/wiki/Stripboard).
-* 0,96 Zoll OLED SSD1306 Display I2C 128 x 64 Pixel [AZ Delivery](https://www.az-delivery.de/products/0-96zolldisplay)
-* 4 M2x3mm self-tappig screws to fix the display
-* Power Supply 5V 
-* Device Housing ([Printables](https://www.printables.com/model/342198-gas-metering-device-housing-for-pcb))
-
 **To program the Arduino** 
 
 * FTDI Adapter [details](https://asksinpp.de/Grundlagen/01_hardware.html#aufbau)
