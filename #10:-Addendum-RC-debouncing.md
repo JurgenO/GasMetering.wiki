@@ -1,8 +1,12 @@
-The Reed Switch may be connected to the Arduino Pro Mini without any RC debouncing:
+The following diagram illustrates the voltage over time when the Reed Switch closes.
+
+The blue line display the voltage at Arduino Input A0.
+The yellow line display the voltage at the Reed Switch.
+
+![Voltage over Time](https://github.com/JurgenO/GasMetering/blob/main/Bouncing.gif)
 
 
 
-![Reed Switch connected without RC debouncing](https://github.com/JurgenO/GasMetering/blob/main/p147_GasMetering_noRC_Schaltplan.jpg)
 
 When the Reed Switch closes, this may lead to bouncing. See the oscilloskope trace below, measured at Arduino's input A0:
 
