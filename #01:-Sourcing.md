@@ -11,7 +11,7 @@
 * Resistor 10 kOhm
 * Resistor 100 Ohm 
 * Capacity 100 nF
-* Resistor 470 Ohm 
+* Resistor 330 Ohm 
 * LED 3mm
 * Circuit board  
 > I used "Platine AskSinPP-Universal-X" via [Smarthome-Tipps](https://www.smarthome-tricks.de/produkt/platine-asksinpp-universal-x/)
