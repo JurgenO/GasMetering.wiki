@@ -22,7 +22,7 @@ For debouncing, I added
 * 0,96 Zoll OLED SSD1306 Display I2C 128 x 64 Pixel [AZ Delivery](https://www.az-delivery.de/products/0-96zolldisplay)
 * 4 M2x3mm self-tappig screws to fix the display
 * Power Supply 5V 
-* Device Housing (currently in development)
+* Device Housing ([Printables](https://www.printables.com/model/342198-gas-metering-device-housing-for-pcb))
 
 **To program the Arduino** 
 
