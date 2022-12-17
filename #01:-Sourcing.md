@@ -1,19 +1,21 @@
-**What you need for the sensor**
+**Sensor**
 
 * Reed Switch, NO (Normally Open), 1.8 mm glas diameter, 10 mm glas length ([Reichelt KSK 1A87 Reed-Kontakt](https://www.reichelt.de/reed-kontakt-1-schliesser-i-0-1a-2-0mm-ksk-1a87-p6281.html?search=KSK+1a87) )
-* Resistor 10 kOhm
 * Sensor housing ( [Printables](https://www.printables.com/model/308913-gas-metering-device-sensor-housing-for-reed-switch) or [Thingiverse](https://www.thingiverse.com/thing:5603875) )
 * Cable
 
 For debouncing, I added
-* Resistor 100 Ohm
-* Capacity 100 nF
 
 
 **What you need for the AskSin++ / Homematic**
 
 * Arduino Pro Mini 3.3V ATMega328P [details](https://asksinpp.de/Grundlagen/01_hardware.html#aufbau)
 * CC1101 Radio Module [details](https://asksinpp.de/Grundlagen/01_hardware.html#aufbau)
+* Resistor 10 kOhm
+* Resistor 100 Ohm 
+* Capacity 100 nF
+* Resistor 470 Ohm 
+* LED 3mm
 * Circuit board  
 > I used "Platine AskSinPP-Universal-X" via [Smarthome-Tipps](https://www.smarthome-tricks.de/produkt/platine-asksinpp-universal-x/)
 > However, this is out of stock currently (November 2022). 
