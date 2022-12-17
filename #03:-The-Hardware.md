@@ -14,3 +14,6 @@ Find technical details about Arduino Pro Mini and AskSinPP [here](https://asksin
 # Schematic 
 ![Schematic-circuit](https://github.com/JurgenO/GasMetering/blob/main/p147_GasMetering_Schaltplan.jpg)
 
+# PCB
+
+![PCB](https://github.com/JurgenO/GasMetering/blob/main/PCB_Dec_2022_A.gif)
